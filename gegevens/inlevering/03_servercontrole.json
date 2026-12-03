@@ -1,0 +1,11 @@
+{
+  "deelnemerscode": "rene_vandekerckhove",
+  "branch": "student/rene_vandekerckhove",
+  "getest_op_utc": "2026-12-03T16:27:43.682503+00:00",
+  "verbindingen": {
+    "mqtt_tls": "geslaagd",
+    "mqtt_heen_en_terug": "geslaagd",
+    "https": "geslaagd",
+    "api_aanmelding": "geslaagd"
+  }
+}
