@@ -1,4 +1,4 @@
-"""Genereer studentenversies 01–09 vanuit docent/notebooks/ naar notebooks/.
+"""Genereer studentenversies 01–10 vanuit docent/notebooks/ naar notebooks/.
 
 - Laat notebooks/00_start_hier.ipynb volledig ongemoeid (SHA-256-bewaakt).
 - Verwijdert alle cellen met tag "oplossing" (antwoorden, oplossings-code en docent-bypasses).
@@ -155,13 +155,17 @@ def controleer_studentennotebook(pad: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--nummer', type=int, choices=range(1, 10),
-                        help='Genereer uitsluitend dit notebook. Zonder keuze: 01–09.')
+    parser.add_argument('--nummer', type=int, choices=range(1, 11),
+                        help='Genereer uitsluitend dit notebook. Zonder keuze: 01–10.')
     args = parser.parse_args()
     controleer_notebook_00()
-    patroon = f'{args.nummer:02d}_*.ipynb' if args.nummer else '0[1-9]_*.ipynb'
-    docent_notebooks = sorted(DOCENT_DIR.glob(patroon))
-    verwacht = 1 if args.nummer else 9
+    if args.nummer:
+        docent_notebooks = sorted(DOCENT_DIR.glob(f'{args.nummer:02d}_*.ipynb'))
+    else:
+        docent_notebooks = sorted(
+            p for p in DOCENT_DIR.glob('[0-9][0-9]_*.ipynb') if not p.name.startswith('00_')
+        )
+    verwacht = 1 if args.nummer else 10
     if len(docent_notebooks) != verwacht:
         raise RuntimeError(
             f"Verwacht {verwacht} docentnotebooks, gevonden: {[p.name for p in docent_notebooks]}"
