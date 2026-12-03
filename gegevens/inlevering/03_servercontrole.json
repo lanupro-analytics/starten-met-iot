@@ -1,0 +1,11 @@
+{
+  "deelnemerscode": "theophile_deprez",
+  "branch": "student/theophile_deprez",
+  "getest_op_utc": "2026-12-03T15:41:32.818932+00:00",
+  "verbindingen": {
+    "mqtt_tls": "geslaagd",
+    "mqtt_heen_en_terug": "geslaagd",
+    "https": "geslaagd",
+    "api_aanmelding": "geslaagd"
+  }
+}
