@@ -1,0 +1,10 @@
+{
+  "deelnemerscode": "kenzo_meulemeester",
+  "rol": "gewichten",
+  "bronnen": {
+    "asserva": {
+      "aantal": 80028,
+      "sha256": "894618c5a3275a33c2fc75841814a4d18948351c70afc8cf6c1a65eccb7f0a58"
+    }
+  }
+}
