@@ -1,0 +1,68 @@
+{
+  "deelnemerscode": "kenzo_meulemeester",
+  "branch": "student/kenzo_meulemeester",
+  "rol": "gewichten",
+  "getest_op_utc": "2026-12-09T11:32:28.308843+00:00",
+  "methode": "vijf_dichtste_filter0_07_v3",
+  "populatie": 101,
+  "hokken": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10"
+  ],
+  "bruikbare_dieren_per_interval": {
+    "1": 98,
+    "2": 99,
+    "3": 99,
+    "4": 99
+  },
+  "gekozen_hok": "3",
+  "gekozen_interval": 2,
+  "eigen_voederconversie": 1.0003544303797474,
+  "basis": {
+    "schema_versie": 1,
+    "methode": "vijf_dichtste_filter0_07_v3",
+    "regels": {
+      "basis_vanaf": "2023-08-24",
+      "basis_tot_exclusief": "2023-09-21",
+      "grenzen": [
+        "2023-08-25",
+        "2023-09-01",
+        "2023-09-08",
+        "2023-09-15",
+        "2023-09-20"
+      ],
+      "grensgewicht": "gemiddelde vijf dichtste individuele metingen",
+      "aantal_gewichten": 5,
+      "filter": "uitsluitend tekst 0",
+      "flagged": "uitgesloten",
+      "imputed_en_exit": "uitgesloten",
+      "voedertoewijzing": "bezoekstart, begin inclusief, einde exclusief",
+      "dekking": "som van alle behouden bezoeken per interval, minstens één record per interval",
+      "groei": "uitsluitend positieve groei voor voederconversie"
+    },
+    "bronnen": {
+      "asserva": {
+        "aantal": 80028,
+        "sha256": "894618c5a3275a33c2fc75841814a4d18948351c70afc8cf6c1a65eccb7f0a58"
+      },
+      "schauer": {
+        "aantal": 146649,
+        "sha256": "7d8c99caf64a6c128074b81dcf0de003d10f54887fe39a3489ebf0d52d85b249"
+      }
+    },
+    "bestanden": {
+      "populatie.csv": "b287758adc4ce48228dee5e6f31f3e311185352274556d25e7cf4738c364f5c1",
+      "daggewichten.csv": "0fe531e3b0d3be6feb5f2cdda12b9eac5cf859505d23f093a011f7685e4b4ce2",
+      "dierintervallen.csv": "56d15b66ef18e50b1f4d3da77c0f6bc2ca6243b8a8c67cc47c72c5676ddcc460",
+      "hokresultaten.csv": "2cdc92da67e779cca28e48eb3594a241645b8e912374e47fc0067f0b449b7591"
+    }
+  }
+}
