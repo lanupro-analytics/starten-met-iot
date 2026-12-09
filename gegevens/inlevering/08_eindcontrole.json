@@ -1,0 +1,98 @@
+{
+  "deelnemerscode": "theophile_deprez",
+  "branch": "student/theophile_deprez",
+  "rol": "voederopname",
+  "gecontroleerd_op_utc": "2026-12-09T17:44:07.611242+00:00",
+  "bronnen": {
+    "asserva": {
+      "aantal": 132222,
+      "sha256": "118ae5aebf876d8290d93aa314dfaa7c1539ed10d44bc5f5a077e9888c5d0802"
+    },
+    "schauer": {
+      "aantal": 233601,
+      "sha256": "53dc1b6a0a1933a41db378c1c38ddc95cb3c81a45725f85874e288079018d414"
+    }
+  },
+  "excel_import": {
+    "voor": 233601,
+    "nieuw": 0,
+    "ongewijzigd": 86952,
+    "na": 233601
+  },
+  "excel_herhaling": {
+    "voor": 233601,
+    "nieuw": 0,
+    "ongewijzigd": 86952,
+    "na": 233601
+  },
+  "mqtt_bevestigd": 86952,
+  "server_gelijk_aan_bronnen": true,
+  "api_import": {
+    "gecontroleerd_op_utc": "2026-12-09T16:10:09.028818+00:00",
+    "nieuw": 139146,
+    "ongewijzigd": 226677,
+    "bronnen": {
+      "asserva": {
+        "aantal": 132222,
+        "sha256": "118ae5aebf876d8290d93aa314dfaa7c1539ed10d44bc5f5a077e9888c5d0802"
+      },
+      "schauer": {
+        "aantal": 233601,
+        "sha256": "53dc1b6a0a1933a41db378c1c38ddc95cb3c81a45725f85874e288079018d414"
+      }
+    },
+    "grens": 365823
+  },
+  "api_herhaling": {
+    "gecontroleerd_op_utc": "2026-12-09T16:13:44.908461+00:00",
+    "nieuw": 0,
+    "ongewijzigd": 365823,
+    "bronnen": {
+      "asserva": {
+        "aantal": 132222,
+        "sha256": "118ae5aebf876d8290d93aa314dfaa7c1539ed10d44bc5f5a077e9888c5d0802"
+      },
+      "schauer": {
+        "aantal": 233601,
+        "sha256": "53dc1b6a0a1933a41db378c1c38ddc95cb3c81a45725f85874e288079018d414"
+      }
+    },
+    "grens": 365823
+  },
+  "basis_ongewijzigd": true,
+  "methode": "vijf_dichtste_filter0_07_v3",
+  "bruikbare_dieren_per_interval": {
+    "1": 98,
+    "2": 99,
+    "3": 99,
+    "4": 99,
+    "5": 94,
+    "6": 99,
+    "7": 99
+  },
+  "gekozen_hokken": [
+    "1",
+    "9"
+  ],
+  "gekozen_periode": "geheel",
+  "gekozen_strategie": "LRE10",
+  "bedrijfsadvies": "Ik kies LRE10: over de hele proef groeiden deze hokken even goed als HRE10 met een lagere voederconversie (ongeveer 1,35), en minder eiwit is goedkoper en geeft minder stikstofuitscheiding. Ik zou het eerst op enkele hokken testen, want voerprijzen, uitval en diergezondheid ken ik nog niet.",
+  "snapshot": {
+    "bestand": "08_analysedatabase.db.gz",
+    "bytes": 52741062,
+    "sha256": "a2111188239538ed31d6e6f449c1cc81f48e875cfd06a312c4b7a821a1276e80"
+  },
+  "resultaatbestanden": {
+    "audit.csv": "754b4781d032822f8151ad89640c01c3e97b06c34073ce5190dcb7ead31b1aea",
+    "bedrijfsadvies.txt": "6b6083dda3febbb2e7b22c36586547e5f61f374c0a5699cb8594fe5c6f071055",
+    "dierintervallen.csv": "c00dfef1b1b97e7ebf0dd177f530cf984bbebe985285fdc12a0eb4abeda917de",
+    "dierperioden.csv": "0ee0a528098f314b307ae7a22c920bbb3879a047390aa3c00886480c0cf48d9d",
+    "groei_tegen_conversie.csv": "37c52fabe20c56ac4a97e8b2281495ec20aa3f9a93b8d1b60cf5a519b1ffdc6c",
+    "hok_voederstrategie.csv": "637b9a055e0583ea5824f195da2c48024585788886aef2f41ade0fa8c8e87b1a",
+    "hokhypothesen.csv": "a5f37cc634f7a167d9240dc7ade6f9bca6efdfb41b0e6270b40535665511bb09",
+    "hokintervallen.csv": "688ef3d09dcc1a6008748cfbc3235e1482df51d1911dfb054f1d4823452ee98b",
+    "hokperioden.csv": "1797a03f074ad9bb62f9809ffca4b0682992a21e7647a327f4d19e92d807b821",
+    "uitsluitingen_voederfasen.csv": "224cbfb8147f941b771592d64553a5d77e32d78410488bf60c607ad351163c5a",
+    "voederfasen.csv": "50fab90456a07949d16957d9af369808dd024a612af66c21467f31778f267d96"
+  }
+}

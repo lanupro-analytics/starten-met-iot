@@ -1,0 +1,10 @@
+{
+  "deelnemerscode": "theophile_deprez",
+  "rol": "voederopname",
+  "bronnen": {
+    "schauer": {
+      "aantal": 233601,
+      "sha256": "53dc1b6a0a1933a41db378c1c38ddc95cb3c81a45725f85874e288079018d414"
+    }
+  }
+}
