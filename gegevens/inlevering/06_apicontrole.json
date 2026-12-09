@@ -1,0 +1,52 @@
+{
+  "deelnemerscode": "theophile_deprez",
+  "branch": "student/theophile_deprez",
+  "rol": "voederopname",
+  "getest_op_utc": "2026-12-09T10:03:53.683617+00:00",
+  "api_versie": 1,
+  "https_en_aanmelding": "geslaagd",
+  "selectie": {
+    "meettype": "voederopname",
+    "hok": "1",
+    "vanaf": "2023-08-24",
+    "tot": "2023-08-27",
+    "limiet": 5
+  },
+  "selectie_aantal": 5,
+  "lege_selectie_status": 200,
+  "ongeldige_aanvraag_status": 422,
+  "eerste_import": {
+    "gecontroleerd_op_utc": "2026-12-09T09:26:48.334409+00:00",
+    "nieuw": 226677,
+    "ongewijzigd": 0,
+    "bronnen": {
+      "asserva": {
+        "aantal": 80028,
+        "sha256": "894618c5a3275a33c2fc75841814a4d18948351c70afc8cf6c1a65eccb7f0a58"
+      },
+      "schauer": {
+        "aantal": 146649,
+        "sha256": "7d8c99caf64a6c128074b81dcf0de003d10f54887fe39a3489ebf0d52d85b249"
+      }
+    },
+    "grens": 226677
+  },
+  "herhaalde_import": {
+    "gecontroleerd_op_utc": "2026-12-09T09:40:48.093333+00:00",
+    "nieuw": 0,
+    "ongewijzigd": 226677,
+    "bronnen": {
+      "asserva": {
+        "aantal": 80028,
+        "sha256": "894618c5a3275a33c2fc75841814a4d18948351c70afc8cf6c1a65eccb7f0a58"
+      },
+      "schauer": {
+        "aantal": 146649,
+        "sha256": "7d8c99caf64a6c128074b81dcf0de003d10f54887fe39a3489ebf0d52d85b249"
+      }
+    },
+    "grens": 226677
+  },
+  "inhoud_gelijk_aan_05": true,
+  "analysebestand": "gegevens/werk/analyse_06.db"
+}
