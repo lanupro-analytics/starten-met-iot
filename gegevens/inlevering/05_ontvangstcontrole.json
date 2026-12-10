@@ -1,0 +1,21 @@
+{
+  "deelnemerscode": "rene_vandekerckhove",
+  "branch": "student/rene_vandekerckhove",
+  "rol": "voederopname",
+  "partner": "dummie_asserva",
+  "getest_op_utc": "2026-12-10T16:00:18.740658+00:00",
+  "bronnen": {
+    "asserva": {
+      "aantal": 80028,
+      "sha256": "894618c5a3275a33c2fc75841814a4d18948351c70afc8cf6c1a65eccb7f0a58"
+    },
+    "schauer": {
+      "aantal": 146649,
+      "sha256": "7d8c99caf64a6c128074b81dcf0de003d10f54887fe39a3489ebf0d52d85b249"
+    }
+  },
+  "volledigheid": "geslaagd",
+  "herhaling_zonder_extra_metingen": true,
+  "ongeldig_bericht_afgewezen": true,
+  "abonnementen_na_herstel": "gereed"
+}
