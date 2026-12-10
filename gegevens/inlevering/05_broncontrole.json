@@ -1,0 +1,10 @@
+{
+  "deelnemerscode": "dummie_schauer",
+  "rol": "voederopname",
+  "bronnen": {
+    "schauer": {
+      "aantal": 146649,
+      "sha256": "7d8c99caf64a6c128074b81dcf0de003d10f54887fe39a3489ebf0d52d85b249"
+    }
+  }
+}
