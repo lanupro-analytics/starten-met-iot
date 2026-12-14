@@ -1,0 +1,39 @@
+{
+  "bestanden": {
+    "daggewichten.csv": "f749f2d26301a182380d1582922f5b2a9563f257b65977b245ecee3a2e381923",
+    "dierintervallen.csv": "56d15b66ef18e50b1f4d3da77c0f6bc2ca6243b8a8c67cc47c72c5676ddcc460",
+    "hokresultaten.csv": "2cdc92da67e779cca28e48eb3594a241645b8e912374e47fc0067f0b449b7591",
+    "populatie.csv": "b287758adc4ce48228dee5e6f31f3e311185352274556d25e7cf4738c364f5c1"
+  },
+  "bronnen": {
+    "asserva": {
+      "aantal": 80028,
+      "sha256": "894618c5a3275a33c2fc75841814a4d18948351c70afc8cf6c1a65eccb7f0a58"
+    },
+    "schauer": {
+      "aantal": 146649,
+      "sha256": "7d8c99caf64a6c128074b81dcf0de003d10f54887fe39a3489ebf0d52d85b249"
+    }
+  },
+  "methode": "vijf_dichtste_filter0_07_v3",
+  "regels": {
+    "aantal_gewichten": 5,
+    "basis_tot_exclusief": "2023-09-21",
+    "basis_vanaf": "2023-08-24",
+    "dekking": "som van alle behouden bezoeken per interval, minstens één record per interval",
+    "filter": "uitsluitend tekst 0",
+    "flagged": "uitgesloten",
+    "grensgewicht": "gemiddelde vijf dichtste individuele metingen",
+    "grenzen": [
+      "2023-08-25",
+      "2023-09-01",
+      "2023-09-08",
+      "2023-09-15",
+      "2023-09-20"
+    ],
+    "groei": "uitsluitend positieve groei voor voederconversie",
+    "imputed_en_exit": "uitgesloten",
+    "voedertoewijzing": "bezoekstart, begin inclusief, einde exclusief"
+  },
+  "schema_versie": 1
+}
