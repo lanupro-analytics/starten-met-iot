@@ -1,11 +1,11 @@
 hok,strategie,zekerheid,argument
-1,HRE18,middel,Snelste groei dag 10–18 (0.491 kg/d) bij gunstige conversie 1.111; beste geheel (1.183).
-2,LRE10,laag,"Laagste groei dag 1–10 van de vier (0.195); na dag 18 middelmatig (0.403 kg/d, conversie 1.505)."
-3,LRE18,middel,"Traagste groei dag 10–18 (0.362 kg/d); conversie normaal (1.141), dus traag doordat het hok weinig eet."
-4,HRE18,middel,Groei dag 10–18 0.475 kg/d met beste conversie 1.092; na dag 18 conversie 1.847.
-5,LRE10,laag,"Groei dag 1–10 0.201 kg/d, bijna gelijk aan hok 9 – twijfelgeval; na dag 18 zwak (0.273, conversie 1.972)."
-6,LRE18,laag,Groei dag 10–18 0.401 kg/d bij hoge conversie 1.288: traag ondanks redelijke opname.
-7,LRE18,laag,"Groei dag 10–18 0.406 kg/d, conversie 1.294; na dag 18 juist snelste groei (0.618)."
-8,HRE18,middel,"Groei dag 10–18 0.480 kg/d, conversie 1.107; na dag 18 wel sterke daling (1.870)."
-9,HRE10,laag,"Groei dag 1–10 0.203 kg/d; na dag 18 sterk (0.516 kg/d, conversie 1.322)."
-10,HRE10,laag,"Hoogste groei dag 1–10 van de vier (0.209), maar na dag 18 slechts 0.328 kg/d, conversie 1.814."
+1,HRE10,matig,"Snelste groei dag 1-10 (0,255) en geen dip na dag 18, dus vroege wissel."
+2,LRE10,laag,"Traagste start dag 1-10 en maar een kleine dip na dag 18 (1,505)."
+3,LRE18,laag,"Traagste groei dag 10-18, maar ook laagste opname en 1 dier zonder groei."
+4,HRE18,matig,"Snelle groei dag 10-18 (0,475) met beste conversie, dip na dag 18."
+5,LRE18,laag,"Groei dag 10-18 net lager dan hok 10, sterke dip na dag 18."
+6,LRE18,matig,"Lage groei dag 10-18 (0,401) bij normale opname, wijst op eiwittekort."
+7,HRE10,laag,"Goede start dag 1-10 en geen dip na dag 18 (conversie 1,233)."
+8,HRE18,matig,"Snelle groei dag 10-18 (0,480) en duidelijke dip na dag 18."
+9,LRE10,laag,"Geen dip na dag 18, maar tragere start dag 1-10 dan hok 1 en 7."
+10,HRE18,laag,"Groei dag 10-18 net hoger dan hok 5, twijfel met LRE18."
